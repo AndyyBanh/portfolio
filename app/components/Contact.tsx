@@ -25,7 +25,7 @@ const Contact = ({ pageHref }: { pageHref?: string }) => {
         {pageHref && <PageLink href={pageHref} />}
       </div>
       <CodeComment className='text-center'>
-        Open to co-op and internship opportunities — reach out!
+        Looking for a Summer 2028 software engineering internship. Reach out!
       </CodeComment>
       <CodeComment className='text-center mb-6'>
         Always happy to chat about your experiences and life, too.

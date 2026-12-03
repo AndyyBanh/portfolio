@@ -15,6 +15,10 @@ const Artifacts = () => {
         <span className='font-mono text-xs text-syn-constant'>[{artifactIndex.length}]</span>
       </div>
 
+      <p className='text-sm text-muted-foreground'>
+        Selected work, each tagged with the Lassonde competencies it shows.
+      </p>
+
       <ul className='-mx-2 flex flex-col'>
         {artifactIndex.map(({ kind, title, href, competencies }) => (
           <li key={`${kind}-${title}`}>

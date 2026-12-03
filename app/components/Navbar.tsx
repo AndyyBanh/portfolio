@@ -24,11 +24,11 @@ const navLinks = [
 ];
 
 const socials = [
-  { icon: Github, href: "https://github.com/AndyyBanh", label: "Github" },
+  { icon: Github, href: "https://github.com/AndyyBanh", label: "GitHub" },
   {
     icon: Linkedin,
     href: "https://www.linkedin.com/in/andy-banh-a643a0278/",
-    label: "Linkedin",
+    label: "LinkedIn",
   },
   { icon: Mail, href: "mailto:andybanhab@gmail.com", label: "Email" },
 ];

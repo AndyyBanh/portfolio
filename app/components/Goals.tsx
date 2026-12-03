@@ -1,6 +1,7 @@
 import React from 'react'
 import { Card, CardDescription, CardTitle } from '@/components/ui/card'
 import { HoverFocusGroup, HoverFocusItem } from '@/components/ui/hover-focus'
+import { cn } from '@/lib/utils'
 import PageLink from './PageLink'
 import { CodeHeading } from './SectionParts'
 import { ProgressBar } from './CoopGoals'
@@ -37,9 +38,14 @@ const Goals = ({ pageHref }: { pageHref?: string }) => {
             </Card>
           </HoverFocusItem>
 
-          {otherMilestones.map(({ when, personal, goals }) => (
+          {otherMilestones.map(({ when, personal, goals }, i) => (
             <HoverFocusItem key={when} asChild>
-              <Card className='gap-4 p-5 hover:border-syn-function/60 hover:bg-line'>
+              <Card
+                className={cn(
+                  'gap-4 p-5 hover:border-syn-function/60 hover:bg-line',
+                  otherMilestones.length % 2 === 1 && i === otherMilestones.length - 1 && 'sm:col-span-2'
+                )}
+              >
                 <p className={eyebrow}>{when}</p>
                 {personal &&
                   personalTrackedGoals.map((goal) => (

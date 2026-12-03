@@ -16,7 +16,8 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: "Andy Banh",
-  description: "Portfolio",
+  description:
+    "Andy Banh is a Computer Science student at York University looking for a Summer 2028 software engineering internship in backend and distributed systems.",
 };
 
 export default function RootLayout({
