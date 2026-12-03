@@ -24,7 +24,7 @@ const GoalsRoadmap = () => {
         </CodeComment>
         <h1 className='text-3xl sm:text-4xl font-bold tracking-tight'>Where I&apos;m headed</h1>
         <p className='text-base sm:text-lg leading-relaxed text-muted-foreground'>
-          My path to landing a second co-op and a new grad role in tech, while deepening my knowledge of distributed systems.
+          My path to a Summer 2028 software engineering internship and a new grad role, while I go deeper on backend and distributed systems.
         </p>
       </header>
 
@@ -67,11 +67,13 @@ const GoalsRoadmap = () => {
                         <CardTitle className='text-base'>{goal.title}</CardTitle>
                         <CardDescription>{goal.description}</CardDescription>
                         {goal.progress && <ProgressBar label={goal.title} {...goal.progress} />}
-                        <ul className='mt-1 list-disc pl-4 text-sm text-muted-foreground space-y-1'>
-                          {goal.steps.map((step, i) => (
-                            <li key={i}>{step}</li>
-                          ))}
-                        </ul>
+                        {goal.steps.length > 0 && (
+                          <ul className='mt-1 list-disc pl-4 text-sm text-muted-foreground space-y-1'>
+                            {goal.steps.map((step, i) => (
+                              <li key={i}>{step}</li>
+                            ))}
+                          </ul>
+                        )}
                       </Card>
                     </HoverFocusItem>
                   ))}

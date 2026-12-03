@@ -8,14 +8,28 @@ export const milestones: Milestone[] = [
     goals: [],
   },
   {
+    when: "Summer 2028",
+    status: "future",
+    goals: [
+      {
+        title: "Land a software engineering internship",
+        description: "Land my second co-op or internship, ideally on a backend or distributed systems team.",
+        steps: [
+          "Apply to backend and distributed systems SWE roles in Fall 2027",
+          "Keep up LeetCode and system design practice for interviews",
+        ],
+      },
+    ],
+  },
+  {
     when: "Expected Dec 2029",
     status: "future",
     goals: [
       {
         title: "Graduate from York University",
-        description: "Finish my BSc in Computer Science with strong co-op experience. Entering my 3rd year, on pause for my co-op.",
+        description: "Finish my BSc in Computer Science with strong co-op experience. Two of four years done, and I go back to classes after my co-op.",
         progress: { done: 2, target: 4, unit: "years" },
-        steps: ["Land a second co-op/internship for Summer 2028"],
+        steps: [],
       },
     ],
   },

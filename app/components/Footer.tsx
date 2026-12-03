@@ -6,14 +6,14 @@ const Footer = () => (
     <div className="flex items-center gap-6">
       <a
         href="https://github.com/AndyyBanh"
-        aria-label="Github"
+        aria-label="GitHub"
         className="text-muted-foreground transition hover:scale-120 hover:text-syn-function"
       >
         <Github size={22} />
       </a>
       <a
         href="https://www.linkedin.com/in/andy-banh-a643a0278/"
-        aria-label="Linkedin"
+        aria-label="LinkedIn"
         className="text-muted-foreground transition hover:scale-120 hover:text-syn-function"
       >
         <Linkedin size={22} />

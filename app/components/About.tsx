@@ -6,11 +6,11 @@ import { Skeleton } from '@/components/ui/skeleton'
 import { CodeComment } from './SectionParts'
 
 const socials = [
-  { icon: Github, href: "https://github.com/AndyyBanh", label: "Github" },
+  { icon: Github, href: "https://github.com/AndyyBanh", label: "GitHub" },
   {
     icon: Linkedin,
     href: "https://www.linkedin.com/in/andy-banh-a643a0278/",
-    label: "Linkedin",
+    label: "LinkedIn",
   },
   { icon: Mail, href: "mailto:andybanhab@gmail.com", label: "Email" },
 ]
@@ -30,12 +30,17 @@ const About = ({ pageHref }: { pageHref?: string }) => {
         </div>
 
         <CodeComment as='h2' className='text-lg sm:text-2xl font-medium'>
-          typical cs student grinding leetcode, obsessed with backend &amp; distributed systems
+          cs student grinding leetcode, obsessed with backend &amp; distributed systems
         </CodeComment>
 
-        <p className='text-base sm:text-lg max-w-2xl'>
-          Current Software Developer Co-op at <span className='text-syn-function'>GoodLife Fitness</span>, studying @ <span className='text-syn-function'>YorkU</span>
-        </p>
+        <div className='flex flex-col gap-2'>
+          <p className='text-base sm:text-lg'>
+            Current Software Developer Co-op at <span className='text-syn-function'>GoodLife Fitness</span>, studying @ <span className='text-syn-function'>YorkU</span>
+          </p>
+          <p className='text-sm sm:text-base text-muted-foreground'>
+            Looking for a Summer 2028 software engineering internship in backend and distributed systems.
+          </p>
+        </div>
 
         <div className='flex items-center gap-6'>
           {socials.map(({ icon: Icon, href, label }) => (
