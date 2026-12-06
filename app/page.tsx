@@ -5,6 +5,7 @@ import Experience from "./components/Experience";
 import Goals from "./components/Goals";
 import Project from "./components/Project";
 import Skills from "./components/Skills";
+import WhyMeVideo from "./components/WhyMeVideo";
 import WorkPortfolio from "./components/WorkPortfolio";
 import { Reveal } from "@/components/ui/reveal";
 import { cn } from "@/lib/utils";
@@ -39,6 +40,10 @@ export default function Home() {
         revealProps={{ className: "w-full max-w-4xl" }}
       >
         <About pageHref="/about" />
+      </HomeSection>
+
+      <HomeSection id="why-me">
+        <WhyMeVideo />
       </HomeSection>
 
       <HomeSection id="experience" revealProps={{ delay: 200 }}>

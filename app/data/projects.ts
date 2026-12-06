@@ -67,6 +67,8 @@ export const projects: ProjectItem[] = [
         { name: "OpenFeign", why: "Declarative REST clients for the synchronous lookups, like checking both accounts exist before a transfer." },
         { name: "Docker Compose", why: "Starts all four services, four databases, Redis, Kafka and Zookeeper with one command." },
       ],
+      learned:
+        "Building this taught me how distributed systems fit together. Each service has a single responsibility, like moving money or checking for fraud, and they talk to each other through Kafka events and REST calls. What worked was *designing for failure* from the start. Asking what happens when a service crashes or a message arrives twice led me to retries, dead-letter topics, the outbox, and duplicate checks. I also learned that I tend to push through *unknown unknowns* alone for too long. Once I noticed that frustration and asked for help, the gaps in my knowledge closed much faster.",
       limitations: [
         "Services trust the IDs the client sends. The gateway doesn't yet pass the authenticated user downstream to enforce account ownership.",
         "One Kafka broker with one partition per topic: fine locally, but the Fraud Service can't scale out and there's no failover.",
@@ -152,6 +154,8 @@ export const projects: ProjectItem[] = [
         { name: "Bucket4j", why: "Token-bucket rate limiting, stored in Redis." },
         { name: "Docker", why: "Packages the backend so it runs the same everywhere." },
       ],
+      learned:
+        "What worked was using this project as my practice ground. Every time I learned something new, like JWT auth or Redis caching, I built it in here first, where I could see it work end to end. It taught me that I learn best by doing, and that a project can keep growing as long as I keep learning.",
       limitations: [
         "Single-tenant: every logged-in user shares the same washrooms, supplies, and requests. There's no concept of separate businesses.",
         "Fulfilling a request doesn't lower the supply count automatically. Quantities are updated by hand.",
@@ -200,6 +204,8 @@ export const projects: ProjectItem[] = [
         { name: "ChromaDB", why: "A local vector store, with no extra service to run." },
         { name: "OpenAI API", why: "Generates the answers from the retrieved context." },
       ],
+      learned:
+        "What worked was grounding answers in the source text rather than trusting the model on its own. *RAG* is like letting the AI look up the right pages of a textbook before it answers. Building it taught me how these chatbots work under the hood, from splitting text into chunks to finding the passages closest to each question. Through trial and error, I saw how much the answers changed when I tuned the *chunk size*, how many passages to pull, and how strict the relevance cutoff was.",
       limitations: [
         "Quizzes come from a fixed question set, not generated from the material.",
         "Running it requires your own OpenAI API key and source PDF.",
@@ -261,6 +267,8 @@ export const projects: ProjectItem[] = [
         { name: "FastAPI + OpenCV + MediaPipe", why: "Decodes each frame, detects the pose, and computes joint angles with NumPy." },
         { name: "Supabase (PostgreSQL)", why: "Stores user accounts." },
       ],
+      learned:
+        "What worked was measuring before optimizing. Tracking payload size and latency showed me where the stream was slow, so downscaling frames and limiting pending frames paid off clearly. As a visual learner, seeing reps and angles update live on screen kept me motivated through the hardest parts.",
       limitations: [
         "Only the left arm is tracked, so you need to face the camera and use your left side.",
         "Rep counts are kept in the Python service's memory and reset when it restarts.",

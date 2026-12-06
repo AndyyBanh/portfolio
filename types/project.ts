@@ -12,6 +12,7 @@ export type ProjectDetails = {
   about: string[]
   features: { title: string; description: string }[]
   stack: { name: string; why: string }[]
+  learned?: string // short reflection: what worked and what it taught me
   limitations: string[]
   future: string[]
   futureNote?: string
