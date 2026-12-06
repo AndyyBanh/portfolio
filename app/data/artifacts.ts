@@ -29,6 +29,12 @@ export const artifacts = {
       "Reflective essay, “Out of reach.” A short essay that draws on my experiences so far, covering my strengths, my weaknesses and how I plan to address them, my values, and how I learn. Writing it meant being honest about where I fall short, like explaining my thought process in meetings, and setting a plan to get 1% better each day. It shows how I communicate in writing and how I keep learning. It matters because it's a deeper look at who I am beyond my resume.",
     competencies: ["Communication Skills", "Life-Long Learning"],
   },
+  vision: {
+    source: "COOP-2100 coursework",
+    caption:
+      "Vision essay, “Dependable by design.” A reflective essay on the engineer I want to become and how my goals balance with the needs of society. Thinking through who depends on the systems I build, how much energy they use, and what outages cost pushed my sense of ethics, social impact, and economics. It matters because it shows I plan to grow my career while keeping the people and world my work affects in mind.",
+    competencies: ["Ethics and Equity", "Impact on Society and the Environment", "Economics and Project Management"],
+  },
   goodlife: {
     source: "GoodLife co-op · Sept 2026 – Present",
     caption:
@@ -52,6 +58,7 @@ export const artifacts = {
 export const artifactIndex = [
   { ...artifacts.whyMe, kind: "video", title: "Why Me", href: "/about#why-me" },
   { ...artifacts.essay, kind: "essay", title: "Out of reach", href: "/about#essay" },
+  { ...artifacts.vision, kind: "essay", title: "Dependable by design", href: "/goals#vision" },
   { ...artifacts.goodlife, kind: "co-op", title: "GoodLife Fitness", href: "/portfolio" },
   { ...artifacts.riipen, kind: "riipen", title: "Noble Solutions", href: "/portfolio" },
   { ...artifacts.gatewayDiagrams, kind: "project", title: "Financial API Gateway", href: "/projects/financial-api-gateway" },

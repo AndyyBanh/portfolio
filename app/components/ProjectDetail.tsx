@@ -150,6 +150,14 @@ const ProjectDetail = ({
         </Section>
       )}
 
+      {details.learned && (
+        <Section title='What I learned'>
+          <p className='text-sm sm:text-base leading-relaxed'>
+            <Emphasized text={details.learned} />
+          </p>
+        </Section>
+      )}
+
       {details.limitations.length > 0 && (
         <Section title='Limitations'>
           <ul className='list-disc pl-5 space-y-1.5 text-sm sm:text-base leading-relaxed'>

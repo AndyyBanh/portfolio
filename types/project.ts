@@ -12,11 +12,12 @@ export type ProjectDetails = {
   about: string[]
   features: { title: string; description: string }[]
   stack: { name: string; why: string }[]
+  learned?: string 
   limitations: string[]
   future: string[]
   futureNote?: string
   images?: ProjectImage[]
-  artifact?: ArtifactCaption // shown under the images
+  artifact?: ArtifactCaption
 }
 
 export type ProjectItem = {
