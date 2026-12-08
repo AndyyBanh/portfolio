@@ -6,6 +6,9 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "i.ytimg.com", pathname: "/vi/**" },
     ],
   },
+  async redirects() {
+    return [{ source: "/experience", destination: "/career", permanent: true }];
+  },
 };
 
 export default nextConfig;

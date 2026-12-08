@@ -33,14 +33,13 @@ const About = ({ pageHref }: { pageHref?: string }) => {
           cs student grinding leetcode, obsessed with backend &amp; distributed systems
         </CodeComment>
 
-        <div className='flex flex-col gap-2'>
-          <p className='text-base sm:text-lg'>
-            Current Software Developer Co-op at <span className='text-syn-function'>GoodLife Fitness</span>, studying @ <span className='text-syn-function'>YorkU</span>
-          </p>
-          <p className='text-sm sm:text-base text-muted-foreground'>
-            Looking for a Summer 2028 software engineering internship in backend and distributed systems.
-          </p>
-        </div>
+        <p className='max-w-3xl text-sm sm:text-[16px] leading-relaxed'>
+          I&apos;m a third-year Computer Science student at <span className='text-syn-function'>York University</span>, graduating in 2029.
+          I&apos;m currently a Software Developer Co-op at <span className='text-syn-function'>GoodLife Fitness</span>.
+          I spend most of my time on backend and distributed systems, and I love building things and getting them shipped.
+          I&apos;m looking for a Summer 2028 software engineering internship on a backend or distributed systems team.
+          After I graduate, I want to work as a backend engineer building systems that a lot of people depend on.
+        </p>
 
         <div className='flex items-center gap-6'>
           {socials.map(({ icon: Icon, href, label }) => (

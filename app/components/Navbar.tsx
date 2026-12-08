@@ -16,7 +16,7 @@ import { ModeToggle } from "./ModeToggle";
 
 const navLinks = [
   { label: "About", href: "/about" },
-  { label: "Experience", href: "/experience" },
+  { label: "Career", href: "/career" },
   { label: "Projects", href: "/projects" },
   { label: "Portfolio", href: "/portfolio" },
   { label: "Goals", href: "/goals" },

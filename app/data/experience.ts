@@ -1,20 +1,19 @@
 //   - In `highlights`, wrap key phrases/metrics in *asterisks* to emphasize them, e.g. "Cut load time *40%* by ...".
 //   - Without a `logo`, the company's initial is shown.
-//   - /experience sorts newest first by `start`; the home page timeline renders in array order.
+//   - /career sorts newest first by `start`; the home page timeline renders in array order.
 
 import type { ExperienceItem } from "@/types"
 
 export const experienceCategories = [
   { id: "engineering", label: "Engineering" },
   { id: "entrepreneurial", label: "Entrepreneurial" },
-  { id: "education", label: "Education" },
 ] as const
 
 export const experiences: ExperienceItem[] = [
   {
     role: "Software Developer Co-op",
     company: "GoodLife Fitness",
-    period: "Sept 2026 - Present",
+    period: "September 2026 - Present",
     start: "2026-09",
     description: "Developing software as a .NET developer on the Member Applications team.",
     categories: ["engineering"],
@@ -22,7 +21,8 @@ export const experiences: ExperienceItem[] = [
     location: "Remote",
     highlights: [
       "Supported the decommissioning of a legacy database by removing dependencies on its APIs from .NET services",
-      "Raised unit test coverage to *83%* for a core authentication service by identifying coverage gaps",
+      "Raised unit test coverage to *83.7%* for a core authentication service by identifying coverage gaps",
+      "Technologies used: C#, .NET, SQL Server, Azure",
     ],
   },
   {
@@ -42,26 +42,13 @@ export const experiences: ExperienceItem[] = [
     ],
   },
   {
-    role: "BSc Computer Science",
-    company: "York University",
-    period: "Sep 2024 - 2029 (expected)",
-    start: "2024-09",
-    description: "Third-year Computer Science student at York University.",
-    categories: ["education"],
-    logo: "/yorkulogo.jpg",
-    location: "Toronto",
-    highlights: [
-      "Relevant courses: Advanced OOP, Data Structures and Algorithms, Theory of Computation, Introduction to Database Systems",
-    ],
-  },
-  {
-    role: "Sole Proprietor",
-    company: "Self-employed",
+    role: "Founder",
+    company: "Sole Proprietorship",
     period: "April 2025 - Present",
     start: "2025-04",
     description: "Founded and operate an e-commerce business, managing end-to-end operations and selling 500+ products.",
     categories: ["entrepreneurial"],
-    location: "Remote",
+    location: "Toronto, ON",
     highlights: [
       "Founded and managed an ecommerce business, managing full operations including inventory, sales, and customer service, for *500+ products*",
       "Analyzed sales data and trends to optimize product sourcing and pricing, generating over *$60k in revenue* in 2025",

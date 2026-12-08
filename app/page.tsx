@@ -46,8 +46,12 @@ export default function Home() {
         <WhyMeVideo />
       </HomeSection>
 
-      <HomeSection id="experience" revealProps={{ delay: 200 }}>
-        <Experience pageHref="/experience" />
+      <HomeSection id="career" revealProps={{ delay: 200 }}>
+        <Experience pageHref="/career" />
+      </HomeSection>
+
+      <HomeSection>
+        <Education />
       </HomeSection>
 
       <HomeSection>
@@ -64,10 +68,6 @@ export default function Home() {
 
       <HomeSection id="goals">
         <Goals pageHref="/goals" />
-      </HomeSection>
-
-      <HomeSection>
-        <Education />
       </HomeSection>
 
       <HomeSection id="artifacts">
