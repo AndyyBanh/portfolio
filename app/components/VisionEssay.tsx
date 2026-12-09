@@ -34,7 +34,7 @@ const VisionEssay = () => {
         <CodeComment className='text-xs font-medium uppercase tracking-wide'>
           Goals · Vision as an engineer
         </CodeComment>
-        <h2 className='text-3xl sm:text-4xl font-bold tracking-tight'>Dependable by design</h2>
+        <h1 className='text-3xl sm:text-4xl font-bold tracking-tight'>Dependable by design</h1>
         <p className='text-sm text-muted-foreground'>Andy Banh · ~3 min read</p>
       </header>
 
@@ -46,9 +46,9 @@ const VisionEssay = () => {
         ))}
 
         <section aria-labelledby='vision-references' className='flex flex-col gap-3 border-t pt-6 mt-4'>
-          <h3 id='vision-references' className='text-xs font-medium uppercase tracking-wide text-muted-foreground'>
+          <h2 id='vision-references' className='text-xs font-medium uppercase tracking-wide text-muted-foreground'>
             References
-          </h3>
+          </h2>
           <ul className='flex flex-col gap-3 text-xs sm:text-sm leading-relaxed text-muted-foreground'>
             {references.map(({ authors, title, publisher, url }) => (
               <li key={url} className='break-words'>

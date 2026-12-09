@@ -35,6 +35,30 @@ export const artifacts = {
       "Vision essay, “Dependable by design.” A reflective essay on the engineer I want to become and how my goals balance with the needs of society. Thinking through who depends on the systems I build, how much energy they use, and what outages cost pushed my sense of ethics, social impact, and economics. It matters because it shows I plan to grow my career while keeping the people and world my work affects in mind.",
     competencies: ["Ethics and Equity", "Impact on Society and the Environment", "Economics and Project Management"],
   },
+  competencyAssessment: {
+    source: "COOP-2100 coursework",
+    caption:
+      "Undergrad competency self-assessment. A coursework self-assessment where I ranked the competencies I most want to develop, with critical thinking and problem solving, collaboration and leadership, and oral and written communication at the top. Turning those rankings into SMART goals for my co-op, like reviewing pull requests and writing technical docs, pushed my problem analysis, teamwork, and communication skills in real work. It matters because it showed me where to focus first, and it gives me a way to measure whether I'm actually getting better.",
+    competencies: ["Problem Analysis", "Individual and Teamwork", "Communication Skills"],
+  },
+  values: {
+    source: "COOP-2100 coursework",
+    caption:
+      "Values assessment. A coursework assessment where I picked and defined my top work and lifestyle values, like building a product I can see at the end of the day, intellectually stimulating work, and peers who push each other to be better. My co-op has put those values to the test. Decommissioning an API meant tracing every service that depended on it and updating them all, which was tricky but fulfilling since those APIs handle member data people see every day, and working through it with my team grew my individual and teamwork skills. It matters because knowing what I value helps me choose roles and teams where I'll keep learning and growing, not just ones that look good on paper.",
+    competencies: ["Individual and Teamwork", "Life-Long Learning"],
+  },
+  eq: {
+    source: "COOP-2100 coursework",
+    caption:
+      "EQ reflection. A reflection on emotional self-awareness, built around a time early in my co-op when I got stuck on a legacy ticket and kept going alone instead of asking for help. Noticing my frustration and reaching out to a teammate pushed my communication skills and showed me how much faster a team moves when people share context. It matters because getting stuck is part of the job, and knowing when to ask for help is how I keep learning from the people around me.",
+    competencies: ["Communication Skills", "Individual and Teamwork"],
+  },
+  learningStyle: {
+    source: "COOP-2100 coursework",
+    caption:
+      "Learning style reflection. A short reflection on how I learn best and how that plays out at work. As a hands-on, visual learner, I picked up my co-op's codebases by running the code and tracing how data moved through each service, which grew my use of engineering tools like .NET, Azure, and our test tooling. Learning this way showed me what production-grade code takes beyond just making it work. It matters because knowing how I learn lets me pick up new systems faster, and that's how I'll keep growing as the tools change.",
+    competencies: ["Use of Engineering Tools", "Life-Long Learning"],
+  },
   goodlife: {
     source: "GoodLife co-op · Sept 2026 – Present",
     caption:
@@ -56,9 +80,13 @@ export const artifacts = {
 } satisfies Record<string, ArtifactCaption>
 
 export const artifactIndex = [
-  { ...artifacts.whyMe, kind: "video", title: "Why Me", href: "/about#why-me" },
-  { ...artifacts.essay, kind: "essay", title: "Out of reach", href: "/about#essay" },
-  { ...artifacts.vision, kind: "essay", title: "Dependable by design", href: "/goals#vision" },
+  { ...artifacts.whyMe, kind: "video", title: "Why Me", href: "/#why-me" },
+  { ...artifacts.essay, kind: "essay", title: "Out of reach", href: "/writing/out-of-reach" },
+  { ...artifacts.vision, kind: "essay", title: "Dependable by design", href: "/writing/dependable-by-design" },
+  { ...artifacts.competencyAssessment, kind: "assessment", title: "Competency Self-Assessment", href: "/writing/competency-assessment" },
+  { ...artifacts.values, kind: "assessment", title: "Values Assessment", href: "/writing/values" },
+  { ...artifacts.eq, kind: "reflection", title: "EQ Reflection", href: "/writing/eq-reflection" },
+  { ...artifacts.learningStyle, kind: "reflection", title: "Learning Style Reflection", href: "/writing/learning-style" },
   { ...artifacts.goodlife, kind: "co-op", title: "GoodLife Fitness", href: "/portfolio" },
   { ...artifacts.riipen, kind: "riipen", title: "Noble Solutions", href: "/portfolio" },
   { ...artifacts.gatewayDiagrams, kind: "project", title: "Financial API Gateway", href: "/projects/financial-api-gateway" },

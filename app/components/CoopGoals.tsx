@@ -75,12 +75,6 @@ export const GoalCard = ({ competency }: { competency: CompetencyGoals }) => (
   <HoverFocusItem asChild>
     <Card className='gap-5 p-5 hover:border-syn-function/60 hover:bg-line'>
       <CardTitle className='text-base'>{competency.name}</CardTitle>
-      {competency.reflection && (
-        <div className='flex flex-col gap-1.5'>
-          <p className='text-xs font-medium uppercase tracking-wide text-muted-foreground'>Reflection</p>
-          <p className='text-sm leading-relaxed text-muted-foreground'>{competency.reflection}</p>
-        </div>
-      )}
       {competency.goals.map((goal, i) => (
         <React.Fragment key={goal.title}>
           {i > 0 && <hr className='border-border' />}

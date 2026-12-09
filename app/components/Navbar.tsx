@@ -15,11 +15,11 @@ import { cn } from "@/lib/utils";
 import { ModeToggle } from "./ModeToggle";
 
 const navLinks = [
-  { label: "About", href: "/about" },
   { label: "Career", href: "/career" },
   { label: "Projects", href: "/projects" },
   { label: "Portfolio", href: "/portfolio" },
   { label: "Goals", href: "/goals" },
+  { label: "Writing", href: "/writing" },
   { label: "Contact", href: "/contact" },
 ];
 

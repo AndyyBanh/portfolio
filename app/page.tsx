@@ -39,7 +39,7 @@ export default function Home() {
         className="min-h-[50vh] flex flex-col items-center justify-center"
         revealProps={{ className: "w-full max-w-4xl" }}
       >
-        <About pageHref="/about" />
+        <About pageHref="/writing/out-of-reach" />
       </HomeSection>
 
       <HomeSection id="why-me">
@@ -54,7 +54,7 @@ export default function Home() {
         <Education />
       </HomeSection>
 
-      <HomeSection>
+      <HomeSection id="skills">
         <Skills />
       </HomeSection>
 

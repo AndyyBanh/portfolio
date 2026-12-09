@@ -11,9 +11,10 @@ const BackButton = () => {
   const isHome = pathname === "/" || pathname === "/index";
   if (isHome) return null;
 
-  const isProjectPage = pathname.startsWith("/projects/");
-  const href = isProjectPage ? "/projects" : "/";
-  const label = isProjectPage ? "All projects" : "Back";
+  // Detail pages go back to their list page, everything else goes home.
+  const section = ["projects", "writing"].find((s) => pathname.startsWith(`/${s}/`));
+  const href = section ? `/${section}` : "/";
+  const label = section ? `All ${section}` : "Back";
 
   return (
     <div className="px-4 sm:px-10 pt-4">
@@ -23,7 +24,7 @@ const BackButton = () => {
         asChild
         className="-ml-3 text-muted-foreground"
       >
-        <Link href={href} aria-label={isProjectPage ? "Back to all projects" : "Back to home"}>
+        <Link href={href} aria-label={section ? `Back to all ${section}` : "Back to home"}>
           <ArrowLeft /> {label}
         </Link>
       </Button>

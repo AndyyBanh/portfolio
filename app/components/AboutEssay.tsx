@@ -23,7 +23,7 @@ const AboutEssay = () => {
         <CodeComment className='text-xs font-medium uppercase tracking-wide'>
           About me · Reflective essay
         </CodeComment>
-        <h2 className='text-3xl sm:text-4xl font-bold tracking-tight'>Out of reach</h2>
+        <h1 className='text-3xl sm:text-4xl font-bold tracking-tight'>Out of reach</h1>
         <p className='text-sm text-muted-foreground'>Andy Banh · ~4 min read</p>
       </header>
 
