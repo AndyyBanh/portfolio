@@ -9,7 +9,7 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       { source: "/experience", destination: "/career", permanent: true },
-      { source: "/about", destination: "/writing/out-of-reach", permanent: true },
+      { source: "/about", destination: "/", permanent: true },
     ];
   },
 };

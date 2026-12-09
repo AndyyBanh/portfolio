@@ -3,7 +3,6 @@ import { Github, Linkedin, Mail, MapPin } from "lucide-react";
 import PageLink from './PageLink'
 import GithubChart from './GithubChart'
 import { Skeleton } from '@/components/ui/skeleton'
-import { CodeComment } from './SectionParts'
 
 const socials = [
   { icon: Github, href: "https://github.com/AndyyBanh", label: "GitHub" },
@@ -26,15 +25,11 @@ const About = ({ pageHref }: { pageHref?: string }) => {
           <span className='flex items-center gap-1 text-sm text-syn-string'>
             <MapPin size="1em" /> Toronto, Canada
           </span>
-          {pageHref && <PageLink href={pageHref} />}
+          {pageHref && <PageLink href={pageHref} label='Read my About Me essay' />}
         </div>
 
-        <CodeComment as='h2' className='text-lg sm:text-2xl font-medium'>
-          cs student grinding leetcode, obsessed with backend &amp; distributed systems
-        </CodeComment>
-
         <p className='max-w-3xl text-sm sm:text-[16px] leading-relaxed'>
-          I&apos;m a third-year Computer Science student at <span className='text-syn-function'>York University</span>, graduating in 2029.
+          I&apos;m a third-year Computer Science student at <span className='text-syn-function'>York University</span>, expected to graduate in April 2029.
           I&apos;m currently a Software Developer Co-op at <span className='text-syn-function'>GoodLife Fitness</span>.
           I spend most of my time on backend and distributed systems, and I love building things and getting them shipped.
           I&apos;m looking for a Summer 2028 software engineering internship on a backend or distributed systems team.

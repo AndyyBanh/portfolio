@@ -15,6 +15,7 @@ import { cn } from "@/lib/utils";
 import { ModeToggle } from "./ModeToggle";
 
 const navLinks = [
+  { label: "About", href: "/" },
   { label: "Career", href: "/career" },
   { label: "Projects", href: "/projects" },
   { label: "Portfolio", href: "/portfolio" },
@@ -33,8 +34,11 @@ const socials = [
   { icon: Mail, href: "mailto:andybanhab@gmail.com", label: "Email" },
 ];
 
-const isActive = (pathname: string, href: string) =>
-  pathname === href || pathname.startsWith(`${href}/`);
+// Vercel reports "/index" for the home page, so treat it as "/".
+const isActive = (pathname: string, href: string) => {
+  const path = pathname === "/index" ? "/" : pathname;
+  return path === href || (href !== "/" && path.startsWith(`${href}/`));
+};
 
 const Navbar = () => {
   const pathname = usePathname();
