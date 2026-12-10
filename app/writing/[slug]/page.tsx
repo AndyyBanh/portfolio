@@ -7,6 +7,7 @@ import EQReflection from "../../components/EQReflection";
 import LearningStyle from "../../components/LearningStyle";
 import ValuesClarification from "../../components/ValuesClarification";
 import VisionEssay from "../../components/VisionEssay";
+import WritingDisclaimer from "../../components/WritingDisclaimer";
 import { writing } from "../../data/writing";
 import { Reveal } from "@/components/ui/reveal";
 
@@ -46,6 +47,7 @@ export default async function WritingPiecePage({ params }: Props) {
         <Reveal>
           <Body />
         </Reveal>
+        <WritingDisclaimer />
       </section>
     </div>
   );

@@ -3,7 +3,7 @@ import Link from 'next/link'
 import ArtifactCaption from './ArtifactCaption'
 import { CodeComment } from './SectionParts'
 import { artifacts } from '../data/artifacts'
-import { eqReflection, eqSummary } from '../data/discoverMyself'
+import { eqReflection } from '../data/discoverMyself'
 
 const EQReflection = () => (
   <article className='w-full max-w-2xl mx-auto'>
@@ -15,14 +15,7 @@ const EQReflection = () => (
     </header>
 
     <div className='flex flex-col gap-5'>
-      <p className='text-base sm:text-lg leading-relaxed'>{eqSummary}</p>
-
-      <section aria-labelledby='eq-reflection-heading' className='flex flex-col gap-2 border-t pt-6'>
-        <h2 id='eq-reflection-heading' className='text-xs font-medium uppercase tracking-wide text-muted-foreground'>
-          Reflection
-        </h2>
-        <p className='text-sm sm:text-base leading-relaxed'>{eqReflection}</p>
-      </section>
+      <p className='text-base sm:text-lg leading-relaxed'>{eqReflection}</p>
 
       <p className='text-sm text-muted-foreground'>
         The goal I set from this:{' '}

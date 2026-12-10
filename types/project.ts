@@ -1,7 +1,7 @@
 import type { ArtifactCaption } from './artifact'
 
 export type ProjectImage = {
-  src: string // path under /public, e.g. "/projects/form-coach/workout.png"
+  src: string // path under /public, e.g. "/projects/financial-api-gateway/architecture.png"
   alt: string
   caption?: string
   width: number
@@ -12,7 +12,6 @@ export type ProjectDetails = {
   about: string[]
   features: { title: string; description: string }[]
   stack: { name: string; why: string }[]
-  learned?: string 
   limitations: string[]
   future: string[]
   futureNote?: string

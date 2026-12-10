@@ -36,6 +36,10 @@ const About = ({ pageHref }: { pageHref?: string }) => {
           After I graduate, I want to work as a backend engineer building systems that a lot of people depend on.
         </p>
 
+        <p className='max-w-3xl text-sm sm:text-[16px] leading-relaxed'>
+          This ePortfolio is for recruiters and hiring managers. It shows my work, how I&apos;ve grown, and where I&apos;m headed.
+        </p>
+
         <div className='flex items-center gap-6'>
           {socials.map(({ icon: Icon, href, label }) => (
             <a

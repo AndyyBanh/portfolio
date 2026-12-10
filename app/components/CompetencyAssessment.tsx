@@ -2,7 +2,7 @@ import React from 'react'
 import ArtifactCaption from './ArtifactCaption'
 import { CodeComment } from './SectionParts'
 import { artifacts } from '../data/artifacts'
-import { competencyReflection, competencySummary } from '../data/discoverMyself'
+import { competencyReflection } from '../data/discoverMyself'
 
 const CompetencyAssessment = () => (
   <article className='w-full max-w-2xl mx-auto'>
@@ -14,14 +14,7 @@ const CompetencyAssessment = () => (
     </header>
 
     <div className='flex flex-col gap-5'>
-      <p className='text-base sm:text-lg leading-relaxed'>{competencySummary}</p>
-
-      <section aria-labelledby='competency-reflection-heading' className='flex flex-col gap-2 border-t pt-6'>
-        <h2 id='competency-reflection-heading' className='text-xs font-medium uppercase tracking-wide text-muted-foreground'>
-          Reflection
-        </h2>
-        <p className='text-sm sm:text-base leading-relaxed'>{competencyReflection}</p>
-      </section>
+      <p className='text-base sm:text-lg leading-relaxed'>{competencyReflection}</p>
 
       <ArtifactCaption {...artifacts.competencyAssessment} className='mt-4' />
     </div>
