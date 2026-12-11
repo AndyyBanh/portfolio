@@ -22,7 +22,7 @@ const GoalsRoadmap = () => {
         <CodeComment className='text-xs font-medium uppercase tracking-wide'>
           Goals · Roadmap
         </CodeComment>
-        <h1 className='text-3xl sm:text-4xl font-bold tracking-tight'>Where I&apos;m headed</h1>
+        <h2 className='text-3xl sm:text-4xl font-bold tracking-tight'>Where I&apos;m headed</h2>
         <p className='text-base sm:text-lg leading-relaxed text-muted-foreground'>
           My path to a Summer 2028 software engineering internship and a new grad role, while I go deeper on backend and distributed systems.
         </p>

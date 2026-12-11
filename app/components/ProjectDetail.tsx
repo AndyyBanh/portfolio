@@ -150,12 +150,9 @@ const ProjectDetail = ({
         </Section>
       )}
 
-      {details.learned && (
-        <Section title='What I learned'>
-          <p className='text-sm sm:text-base leading-relaxed'>
-            <Emphasized text={details.learned} />
-          </p>
-        </Section>
+      {/* Projects without images show their artifact card here, after Results, instead of under the images. */}
+      {details.artifact && !(details.images && details.images.length > 0) && (
+        <ArtifactCaption {...details.artifact} />
       )}
 
       {details.limitations.length > 0 && (

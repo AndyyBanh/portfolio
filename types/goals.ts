@@ -25,4 +25,17 @@ export type CoopGoal = {
   log: ProgressEntry[]
 }
 
-export type CompetencyGoals = { name: string; reflection?: string; goals: CoopGoal[] }
+export type CompetencyGoals = { name: string; goals: CoopGoal[] }
+
+export type DiscoverItem = {
+  kind: string
+  title: string
+  href?: string // leave out for "Coming soon"
+  note?: string
+}
+
+export type DiscoverPortfolio = {
+  title: string
+  intro: string
+  items: DiscoverItem[]
+}

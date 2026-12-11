@@ -29,11 +29,11 @@ const Education = () => {
                             />
                             
                             <div className='flex flex-col'>
-                                <p className='text-xs text-syn-constant'>2024 - 2029 <span className='italic text-syn-comment'>(expected)</span></p>
+                                <p className='text-xs text-syn-constant'>Expected April 2029</p>
                                 <CardTitle className='text-xl'>
                                     York University
                                 </CardTitle>
-                                <p>BSc in Computer Science</p>
+                                <p>Hons. Bachelor of Science in Computer Science</p>
                             </div>
                         </div>
                     </CardHeader>

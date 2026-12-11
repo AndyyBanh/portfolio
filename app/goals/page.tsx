@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
+import DiscoverMyself from "../components/DiscoverMyself";
 import GoalsRoadmap from "../components/GoalsRoadmap";
-import VisionEssay from "../components/VisionEssay";
 import { Reveal } from "@/components/ui/reveal";
 
 export const metadata: Metadata = {
@@ -12,13 +12,13 @@ export default function GoalsPage() {
     <div className="font-sans">
       <section className="flex flex-col items-center px-4 sm:px-8 pt-16 pb-10">
         <Reveal className="w-full">
-          <GoalsRoadmap />
+          <DiscoverMyself />
         </Reveal>
       </section>
 
-      <section id="vision" className="scroll-mt-16 flex flex-col px-4 sm:px-8 py-10">
-        <Reveal>
-          <VisionEssay />
+      <section id="roadmap" className="scroll-mt-16 flex flex-col items-center px-4 sm:px-8 py-10">
+        <Reveal className="w-full">
+          <GoalsRoadmap />
         </Reveal>
       </section>
     </div>

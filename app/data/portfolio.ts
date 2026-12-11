@@ -13,7 +13,7 @@ export const portfolio: PortfolioEntry[] = [
     links: [
       {
         title: "Removed a legacy database's API",
-        note: "Removed a legacy database's API from several .NET services as part of decommissioning the database. The database came from having multiple ways of identifying members across our services. Removing it reduced complexity and saved compute.",
+        note: "Removed a legacy database's API from several .NET services as part of decommissioning the database. Removing it reduced complexity and saved compute.",
         internal: true,
       },
       {

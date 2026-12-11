@@ -18,7 +18,7 @@ const Experience = ({ pageHref }: { pageHref?: string }) => {
   return (
     <div>
       <div className='flex flex-wrap items-center justify-center gap-2 mb-6'>
-        <CodeHeading title='Experience' />
+        <CodeHeading title='Career' />
         {pageHref && <PageLink href={pageHref} />}
       </div>
 

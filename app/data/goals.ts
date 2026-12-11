@@ -22,7 +22,7 @@ export const milestones: Milestone[] = [
     ],
   },
   {
-    when: "Expected Dec 2029",
+    when: "Expected April 2029",
     status: "future",
     goals: [
       {
